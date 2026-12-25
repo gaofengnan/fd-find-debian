@@ -1,4 +1,4 @@
-fd-find for Debian and Ubuntu (deb.griffo.io)
+fd-find for Debian and Ubuntu (deb.gaofn.xyz)
 =============================================
 
 Because /usr/bin/fd is already used by fdclone, the fd binary is installed
@@ -17,6 +17,6 @@ fd and fdfind, in bash, zsh and fish.
 
 The binary is upstream's own release build (glibc), shipped unchanged.
 Upstream: https://github.com/sharkdp/fd
-Packaging: https://github.com/dariogriffo/fd-find-debian
+Packaging: https://github.com/gaofengnan/fd-find-debian
 
- -- Dario Griffo <dariogriffo@gmail.com>
+ -- Fengnan Gao <gao.fengnan@gmail.com>

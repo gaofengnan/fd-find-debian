@@ -1,10 +1,10 @@
 Source: fd-find
 Section: utils
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Homepage: https://github.com/sharkdp/fd
 Package: fd-find
-Version: fd_find_VERSION-BUILD_VERSION~griffo
+Version: fd_find_VERSION-BUILD_VERSION~gaofn
 Architecture: SUPPORTED_ARCHITECTURES
 Depends: FD_DEPENDS
 Description: simple, fast and user-friendly alternative to find

@@ -70,7 +70,7 @@ build_architecture() {
     done
 
     # One package for every suite: upstream ships one binary per architecture.
-    FULL_VERSION="$fd_find_VERSION-${BUILD_VERSION}~griffo_${build_arch}"
+    FULL_VERSION="$fd_find_VERSION-${BUILD_VERSION}~gaofn_${build_arch}"
     echo "  Building $FULL_VERSION"
 
     if ! docker build . -t "fd-find-$build_arch" \
